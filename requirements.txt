@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+# Optional — only if USE_FINBERT=1 (local transformer sentiment):
+# transformers
+# torch
